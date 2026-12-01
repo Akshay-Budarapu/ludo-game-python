@@ -1,0 +1,2 @@
+# Ludo Game uses Python 3.11+ standard library modules only (tkinter, random, json).
+# On Debian/Ubuntu Linux, install Tkinter via: sudo apt install python3-tk

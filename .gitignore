@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local databases, saved games, and runtime state
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.json
+high_score.json
+
+# Generated outputs and packaging artifacts
+output/*
+!output/.gitkeep
+dist/
+build/
+*.egg-info/
+*.zip
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp

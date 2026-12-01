@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ludo-game-python"
+version = "2.0.0"
+description = "Ludo Royale â€” Strategy Board Game: 2-4 player and multi-tier heuristic AI desktop Ludo game with replay history and atomic save validation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  {name = "Akshay Budarapu"}
+]
+maintainers = [
+  {name = "Akshay Budarapu"}
+]
+keywords = ["python", "tkinter", "ludo", "board-game", "canvas", "ai-game", "desktop-game"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Akshay-Budarapu/ludo-game-python"
+Repository = "https://github.com/Akshay-Budarapu/ludo-game-python"
+Author = "https://github.com/Akshay-Budarapu"
+
+[project.scripts]
+ludo-game-python = "ludo_game.__main__:main"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+pythonpath = ["src"]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]
